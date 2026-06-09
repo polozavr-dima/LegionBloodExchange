@@ -1,0 +1,6 @@
+## Title: Legion Blood Exchange
+## Notes: Quick Legion Blood of Sargeras Exchange Panel
+## Author: Партной | Спиртной
+## Version: 3.0
+
+IlneaVendor.lua
